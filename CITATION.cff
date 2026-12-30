@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "Electroweak SMEFT Positivity Ellipsoids, Spin-1 Qutrit Coherence Bounds, and Lean 4 Formal Verification"
+message: "If you use these derivations, Lean 4 proofs, or verification scripts, please cite this release."
+type: software
+authors:
+  - family-names: Iqbal
+    given-names: Abdul Rahim
+    email: ariqbal@mun.ca
+    affiliation: "Memorial University of Newfoundland"
+date-released: "2026-12-30"
+license: MIT
+keywords:
+  - SMEFT
+  - positivity-bounds
+  - lean4
+  - cern-open-data
+  - quantum-tomography
+  - hep-ph

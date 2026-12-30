@@ -1,0 +1,190 @@
+{
+  "n_archives": 23,
+  "total_size_mb": 2.896,
+  "n_dim8_operators_atlas2026": 17,
+  "n_dim6_operators_cms2024": 64,
+  "n_ttbar_bins_top23007": 9,
+  "n_cms2026_Z_curves": 18,
+  "r2_top23007_qi_table": {
+    "inclusive measurement": {
+      "C_diag": [
+        -0.027871,
+        -0.33004,
+        -0.3053
+      ],
+      "C_rk_plus": 0.20758,
+      "qi": {
+        "min_eig": 0.08017498439675236,
+        "is_physical_psd": true,
+        "purity": 0.30643847638393873,
+        "von_neumann_bits": 1.8202935739764765,
+        "concurrence": 0.0,
+        "negativity": 0.0,
+        "horodecki_M_chsh": 0.2249521152987944,
+        "D_trace_over_3": -0.22107033333333334,
+        "C_frobenius_sq": 0.22499751141122498,
+        "M2_leone_mixed_bits": 0.263985825508123
+      }
+    },
+    "$300 < m(t\\bar{t}) < 400 $ GeV": {
+      "C_diag": [
+        -0.26886,
+        -0.53998,
+        -0.42705
+      ],
+      "C_rk_plus": -0.03767100000000001,
+      "qi": {
+        "min_eig": 0.0714710720977163,
+        "is_physical_psd": true,
+        "purity": 0.3905840718320775,
+        "von_neumann_bits": 1.6261615568154615,
+        "concurrence": 0.12290076118134155,
+        "negativity": 0.061292913475221096,
+        "horodecki_M_chsh": 0.4873790759639733,
+        "D_trace_over_3": -0.4119633333333333,
+        "C_frobenius_sq": 0.5579399706145,
+        "M2_leone_mixed_bits": 0.47561900982004496
+      }
+    },
+    "$400 < m(t\\bar{t}) < 600 $ GeV": {
+      "C_diag": [
+        0.018475,
+        -0.28766,
+        -0.34411
+      ],
+      "C_rk_plus": 0.30544,
+      "qi": {
+        "min_eig": 0.058975879234387386,
+        "is_physical_psd": true,
+        "purity": 0.3124225216365243,
+        "von_neumann_bits": 1.7836451669567537,
+        "concurrence": 0.0,
+        "negativity": 0.0,
+        "horodecki_M_chsh": 0.243312252213332,
+        "D_trace_over_3": -0.20443166666666668,
+        "C_frobenius_sq": 0.24872776912936884,
+        "M2_leone_mixed_bits": 0.2901901045075292
+      }
+    },
+    "$600 < m(t\\bar{t}) < 800 $ GeV": {
+      "C_diag": [
+        0.063846,
+        -0.23733,
+        -0.093204
+      ],
+      "C_rk_plus": 0.25814,
+      "qi": {
+        "min_eig": 0.1126271230658817,
+        "is_physical_psd": true,
+        "purity": 0.27758697863706727,
+        "von_neumann_bits": 1.9083261279706476,
+        "concurrence": 0.0,
+        "negativity": 0.0,
+        "horodecki_M_chsh": 0.09678746885996153,
+        "D_trace_over_3": -0.08889600000000002,
+        "C_frobenius_sq": 0.10921672846750001,
+        "M2_leone_mixed_bits": 0.14526800208537852
+      }
+    },
+    "$m(t\\bar{t}) > 800 $ GeV": {
+      "C_diag": [
+        0.20151,
+        -0.1747,
+        -0.040483
+      ],
+      "C_rk_plus": 0.11776999999999999,
+      "qi": {
+        "min_eig": 0.13595328583557537,
+        "is_physical_psd": true,
+        "purity": 0.27143992262641603,
+        "von_neumann_bits": 1.9329448115623544,
+        "concurrence": 0.0,
+        "negativity": 0.0,
+        "horodecki_M_chsh": 0.0822573947740689,
+        "D_trace_over_3": -0.004557666666666666,
+        "C_frobenius_sq": 0.08483804716678,
+        "M2_leone_mixed_bits": 0.11493458507538608
+      }
+    },
+    "$300 < m(t\\bar{t}) < 400 $ GeV, $|cos(\\theta)| < 0.4$": {
+      "C_diag": [
+        0.095981,
+        -0.1549,
+        -0.67133
+      ],
+      "C_rk_plus": -0.14624000000000004,
+      "qi": {
+        "min_eig": -0.03201394696330319,
+        "is_physical_psd": false,
+        "purity": 0.4278664923372725,
+        "von_neumann_bits": 1.4108529214027323,
+        "concurrence": 0.0,
+        "negativity": 0.0,
+        "horodecki_M_chsh": 0.6023653186775704,
+        "D_trace_over_3": -0.24341633333333335,
+        "C_frobenius_sq": 0.623913106489,
+        "M2_leone_mixed_bits": 0.49699404191028407
+      }
+    },
+    "$400 < m(t\\bar{t}) < 600 $ GeV, $|cos(\\theta)| < 0.4$": {
+      "C_diag": [
+        0.31085,
+        -0.33915,
+        -0.23227
+      ],
+      "C_rk_plus": 0.2291,
+      "qi": {
+        "min_eig": 0.017381712249490255,
+        "is_physical_psd": true,
+        "purity": 0.3247450426566375,
+        "von_neumann_bits": 1.6781916783970674,
+        "concurrence": 0.0,
+        "negativity": 0.0,
+        "horodecki_M_chsh": 0.24118497032655026,
+        "D_trace_over_3": -0.08685666666666665,
+        "C_frobenius_sq": 0.2974449072775,
+        "M2_leone_mixed_bits": 0.3402257628072325
+      }
+    },
+    "$600 < m(t\\bar{t}) < 800 $ GeV, $|cos(\\theta)| < 0.4$": {
+      "C_diag": [
+        0.5677,
+        -0.32632,
+        0.13591
+      ],
+      "C_rk_plus": 0.27363,
+      "qi": {
+        "min_eig": 0.0353452927997177,
+        "is_physical_psd": true,
+        "purity": 0.3761851813512399,
+        "von_neumann_bits": 1.6034992552770162,
+        "concurrence": 0.03120515729103253,
+        "negativity": 0.015485748131673653,
+        "horodecki_M_chsh": 0.48973606604523373,
+        "D_trace_over_3": 0.12576333333333334,
+        "C_frobenius_sq": 0.5003838815555,
+        "M2_leone_mixed_bits": 0.43050689944077597
+      }
+    },
+    "$m(t\\bar{t}) > 800 $ GeV, $|cos(\\theta)| < 0.4$": {
+      "C_diag": [
+        0.67833,
+        -0.66072,
+        0.68643
+      ],
+      "C_rk_plus": 6.799199999999936e-05,
+      "qi": {
+        "min_eig": 0.057497358277779964,
+        "is_physical_psd": true,
+        "purity": 0.5991939252758214,
+        "von_neumann_bits": 1.1637728499689304,
+        "concurrence": 0.5224105003253264,
+        "negativity": 0.2610407237851524,
+        "horodecki_M_chsh": 0.9877928270122709,
+        "D_trace_over_3": 0.23468,
+        "C_frobenius_sq": 1.395742662439956,
+        "M2_leone_mixed_bits": 0.5610152562561931
+      }
+    }
+  }
+}

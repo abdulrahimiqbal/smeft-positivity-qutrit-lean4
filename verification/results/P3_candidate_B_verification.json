@@ -1,0 +1,30 @@
+{
+  "law1_chi2_lo_flat_12dof": 14.8,
+  "law1_chi2_lo_wgg_12dof": 15.437,
+  "law1_mc_chi2s": {
+    "Powheg+P8 predicted coefficient": 7.835,
+    "Powheg+H7 predicted coefficient": 9.136,
+    "MG5_aMC+P8 predicted coefficient": 7.345,
+    "MiNNLO+P8 predicted coefficient": 12.608
+  },
+  "law1_mtt_flatness_chi2_9dof": 3.145,
+  "law1_r95_lo": 0.363,
+  "law1_r95_nlo": 0.232,
+  "law2_bins_passing_ceiling": "39/39",
+  "law2_cms_highpt_individual_pulls": [
+    -2.47,
+    -2.47
+  ],
+  "law2_pdf_free_decoherence_sigma_uncorr_quad": 3.5,
+  "law3_zz_sigma_tot_fb_integrated": 35.1029,
+  "law3_zz_f00_vs_2_15": {
+    "obs": 0.0698,
+    "err": 0.0171,
+    "ceiling": 0.1333
+  },
+  "law3_wz_det": 0.0235,
+  "beats_tuned_mc_out_of_distribution": false,
+  "prior_art_corrections": [
+    "Azatov-Contino-Machado-Riva: arXiv:1607.05236"
+  ]
+}

@@ -1,0 +1,676 @@
+{
+  "total_records": 23,
+  "total_ok": 23,
+  "total_size_kb": 2965.4,
+  "records": [
+    {
+      "inspire": "ins2709671",
+      "tag": "ATLAS_2023_ZZ4l_joint_pol_CP",
+      "regime": "R1_DIBOSON_QUTRIT",
+      "title": "Evidence of pair production of longitudinally polarised vector bosons and study of CP properties in $ZZ \\to 4\\ell$ events with the ATLAS detector at $\\sqrt{s} = 13$ TeV",
+      "arxiv_id": "arXiv:2310.04350",
+      "doi": "10.1007/JHEP12(2023)107",
+      "year": "2023",
+      "collaborations": [
+        "ATLAS"
+      ],
+      "n_tables_declared": 1,
+      "version": 1,
+      "tarball": "ins2709671_ATLAS_2023_ZZ4l_joint_pol_CP.tar.gz",
+      "size_kb": 2.7,
+      "status": "OK",
+      "n_yaml_tables": 1,
+      "sample_tables": [
+        "table_1.yaml"
+      ]
+    },
+    {
+      "inspire": "ins2183192",
+      "tag": "ATLAS_2023_WZ_joint_pol",
+      "regime": "R1_DIBOSON_QUTRIT",
+      "title": "Observation of gauge boson joint-polarisation states in $W^{\\pm}Z$ production from $pp$ collisions at $\\sqrt{s} = 13$ TeV with the ATLAS detector",
+      "arxiv_id": "arXiv:2211.09435",
+      "doi": "10.1016/j.physletb.2023.137895",
+      "year": "2023",
+      "collaborations": [
+        "ATLAS"
+      ],
+      "n_tables_declared": 20,
+      "version": 2,
+      "tarball": "ins2183192_ATLAS_2023_WZ_joint_pol.tar.gz",
+      "size_kb": 10.9,
+      "status": "OK",
+      "n_yaml_tables": 20,
+      "sample_tables": [
+        "data1.yaml",
+        "data10.yaml",
+        "data11.yaml",
+        "data12.yaml",
+        "data13.yaml",
+        "data14.yaml",
+        "data15.yaml",
+        "data16.yaml",
+        "data17.yaml",
+        "data18.yaml",
+        "data19.yaml",
+        "data2.yaml"
+      ]
+    },
+    {
+      "inspire": "ins1949191",
+      "tag": "CMS_2022_WZ_diff_pol_aTGC",
+      "regime": "R1_DIBOSON_QUTRIT",
+      "title": "Measurement of the inclusive and differential WZ production cross sections, polarization angles, and triple gauge couplings in pp collisions at $\\sqrt{s}$ = 13 TeV",
+      "arxiv_id": "arXiv:2110.11231",
+      "doi": "10.1007/JHEP07(2022)032",
+      "year": "2022",
+      "collaborations": [
+        "CMS"
+      ],
+      "n_tables_declared": 60,
+      "version": 1,
+      "tarball": "ins1949191_CMS_2022_WZ_diff_pol_aTGC.tar.gz",
+      "size_kb": 208.8,
+      "status": "OK",
+      "n_yaml_tables": 60,
+      "sample_tables": [
+        "confidence_interval_in_$\\tilde{c}_w$_vs_$\\lambda$.yaml",
+        "confidence_interval_in_$\\tilde{c}_{www}$_vs_$\\lambda$.yaml",
+        "confidence_interval_in_$c_b$_vs_$\\lambda$.yaml",
+        "confidence_interval_in_$c_w$_vs_$\\lambda$.yaml",
+        "confidence_interval_in_$c_{www}$_vs_$\\lambda$.yaml",
+        "conversion_control_region_fitted_distribution.yaml",
+        "correlation_matrix:_jet_multiplicity.yaml",
+        "correlation_matrix:_leading_jet_transverse_momentum.yaml",
+        "correlation_matrix:_m(wz).yaml",
+        "correlation_matrix:_polarization_observable_w.yaml",
+        "correlation_matrix:_polarization_observable_w_(w$^{+}$z).yaml",
+        "correlation_matrix:_polarization_observable_w_(w$^{-}$z).yaml"
+      ]
+    },
+    {
+      "inspire": "ins1720438",
+      "tag": "ATLAS_2019_WZ_pol_13TeV",
+      "regime": "R1_DIBOSON_QUTRIT",
+      "title": "Measurement of $W^{\\pm}Z$ production cross sections and gauge boson polarisation in $pp$ collisions at $\\sqrt{s} = 13$ TeV with the ATLAS detector",
+      "arxiv_id": "arXiv:1902.05759",
+      "doi": "10.1140/epjc/s10052-019-7027-6",
+      "year": "2019",
+      "collaborations": [
+        "ATLAS"
+      ],
+      "n_tables_declared": 24,
+      "version": 1,
+      "tarball": "ins1720438_ATLAS_2019_WZ_pol_13TeV.tar.gz",
+      "size_kb": 8.1,
+      "status": "OK",
+      "n_yaml_tables": 24,
+      "sample_tables": [
+        "data1.yaml",
+        "data10.yaml",
+        "data11.yaml",
+        "data12.yaml",
+        "data13.yaml",
+        "data14.yaml",
+        "data15.yaml",
+        "data16.yaml",
+        "data17.yaml",
+        "data18.yaml",
+        "data19.yaml",
+        "data2.yaml"
+      ]
+    },
+    {
+      "inspire": "ins1818160",
+      "tag": "CMS_2021_ssWW_VBS_pol",
+      "regime": "R1_DIBOSON_QUTRIT",
+      "title": "Measurements of production cross sections of polarized same-sign W boson pairs in association with two jets in proton-proton collisions at $\\sqrt{s} =$ 13 TeV",
+      "arxiv_id": "arXiv:2009.09429",
+      "doi": "10.1016/j.physletb.2020.136018",
+      "year": "2021",
+      "collaborations": [
+        "CMS"
+      ],
+      "n_tables_declared": 4,
+      "version": 1,
+      "tarball": "ins1818160_CMS_2021_ssWW_VBS_pol.tar.gz",
+      "size_kb": 3.1,
+      "status": "OK",
+      "n_yaml_tables": 4,
+      "sample_tables": [
+        "table_4.yaml",
+        "table_5.yaml",
+        "table_6.yaml",
+        "table_7.yaml"
+      ]
+    },
+    {
+      "inspire": "ins1814328",
+      "tag": "CMS_2020_WW_diff_EFT",
+      "regime": "R1_DIBOSON_QUTRIT",
+      "title": "W$^+$W$^-$ boson pair production in proton-proton collisions at $\\sqrt{s} =$ 13 TeV",
+      "arxiv_id": "arXiv:2009.00119",
+      "doi": "10.1103/PhysRevD.102.092001",
+      "year": "2020",
+      "collaborations": [
+        "CMS"
+      ],
+      "n_tables_declared": 8,
+      "version": 2,
+      "tarball": "ins1814328_CMS_2020_WW_diff_EFT.tar.gz",
+      "size_kb": 3.9,
+      "status": "OK",
+      "n_yaml_tables": 8,
+      "sample_tables": [
+        "figure_6_bottom_left.yaml",
+        "figure_6_bottom_right.yaml",
+        "figure_6_top_left.yaml",
+        "figure_6_top_right.yaml",
+        "table_5.yaml",
+        "table_6.yaml",
+        "table_8.yaml",
+        "table_9.yaml"
+      ]
+    },
+    {
+      "inspire": "ins3186797",
+      "tag": "CMS_2026_VBS_combination_aQGC",
+      "regime": "R1_DIBOSON_QUTRIT",
+      "title": "Combination of vector boson scattering measurements in leptonic final states in proton-proton collisions at $\\sqrt{s}$ = 13 TeV",
+      "arxiv_id": "arXiv:2608.01289",
+      "doi": null,
+      "year": "2026",
+      "collaborations": [
+        "CMS"
+      ],
+      "n_tables_declared": 39,
+      "version": 1,
+      "tarball": "ins3186797_CMS_2026_VBS_combination_aQGC.tar.gz",
+      "size_kb": 13.5,
+      "status": "OK",
+      "n_yaml_tables": 39,
+      "sample_tables": [
+        "4-poi_1d_scan:_mu_osww.yaml",
+        "4-poi_1d_scan:_mu_ssww.yaml",
+        "4-poi_1d_scan:_mu_wz.yaml",
+        "4-poi_1d_scan:_mu_zz.yaml",
+        "4-poi_2d_contour:_mu_osww-mu_wz.yaml",
+        "4-poi_2d_contour:_mu_osww-mu_zz.yaml",
+        "4-poi_2d_contour:_mu_ssww-mu_osww.yaml",
+        "4-poi_2d_contour:_mu_ssww-mu_wz.yaml",
+        "4-poi_2d_contour:_mu_ssww-mu_zz.yaml",
+        "4-poi_2d_contour:_mu_wz-mu_zz.yaml",
+        "6-poi_1d_scan:_mu_wmwm.yaml",
+        "6-poi_1d_scan:_mu_wmz.yaml"
+      ]
+    },
+    {
+      "inspire": "ins3131531",
+      "tag": "ATLAS_2026_combined_quartic_EFT_dim8",
+      "regime": "R1_DIBOSON_QUTRIT",
+      "title": "Combined effective field theory interpretation of measurements sensitive to quartic gauge boson couplings in $pp$ collisions at $\\sqrt{s}=13$ TeV with the ATLAS detector",
+      "arxiv_id": "arXiv:2603.18630",
+      "doi": "10.1016/j.physletb.2026.140683",
+      "year": "2026",
+      "collaborations": [
+        "ATLAS"
+      ],
+      "n_tables_declared": 247,
+      "version": 2,
+      "tarball": "ins3131531_ATLAS_2026_combined_quartic_EFT_dim8.tar.gz",
+      "size_kb": 96.5,
+      "status": "OK",
+      "n_yaml_tables": 247,
+      "sample_tables": [
+        "table_100:_2d_expected_68%_confidence_level_contours_for_m0m....yaml",
+        "table_101:_2d_expected_95%_confidence_level_contours_for_m0m....yaml",
+        "table_102:_2d_observed_68%_confidence_level_contours_for_m0m....yaml",
+        "table_103:_2d_observed_95%_confidence_level_contours_for_m0m....yaml",
+        "table_104:_2d_expected_68%_confidence_level_contours_for_m0m....yaml",
+        "table_105:_2d_expected_95%_confidence_level_contours_for_m0m....yaml",
+        "table_106:_2d_observed_68%_confidence_level_contours_for_m0m....yaml",
+        "table_107:_2d_observed_95%_confidence_level_contours_for_m0m....yaml",
+        "table_108:_2d_unitarity_bound_for_m0m7:_1.5_tev_unitarization.yaml",
+        "table_109:_2d_expected_68%_confidence_level_contours_for_m1m....yaml",
+        "table_10:_1d_confidence_level_intervals_for_t0.yaml",
+        "table_110:_2d_expected_95%_confidence_level_contours_for_m1m....yaml"
+      ]
+    },
+    {
+      "inspire": "ins1713565",
+      "tag": "CMS_2019_VBS_WZ_aQGC",
+      "regime": "R1_DIBOSON_QUTRIT",
+      "title": "Measurement of electroweak WZ boson production and search for new physics in WZ $+$ two jets events in pp collisions at $\\sqrt{s} =$ 13 TeV",
+      "arxiv_id": "arXiv:1901.04060",
+      "doi": "10.1016/j.physletb.2019.05.042",
+      "year": "2019",
+      "collaborations": [
+        "CMS"
+      ],
+      "n_tables_declared": 5,
+      "version": 1,
+      "tarball": "ins1713565_CMS_2019_VBS_WZ_aQGC.tar.gz",
+      "size_kb": 3.0,
+      "status": "OK",
+      "n_yaml_tables": 5,
+      "sample_tables": [
+        "Table1.yaml",
+        "Table2.yaml",
+        "Table3.yaml",
+        "Table4.yaml",
+        "Table5.yaml"
+      ]
+    },
+    {
+      "inspire": "ins1781935",
+      "tag": "CMS_2020_VBS_Zgamma_aQGC",
+      "regime": "R1_DIBOSON_QUTRIT",
+      "title": "Measurement of the cross section for electroweak production of a Z boson, a photon and two jets in proton-proton collisions at $\\sqrt{s} =$ 13 TeV and constraints on anomalous quartic couplings",
+      "arxiv_id": "arXiv:2002.09902",
+      "doi": "10.1007/JHEP06(2020)076",
+      "year": "2020",
+      "collaborations": [
+        "CMS"
+      ],
+      "n_tables_declared": 3,
+      "version": 1,
+      "tarball": "ins1781935_CMS_2020_VBS_Zgamma_aQGC.tar.gz",
+      "size_kb": 2.3,
+      "status": "OK",
+      "n_yaml_tables": 3,
+      "sample_tables": [
+        "table1.yaml",
+        "table2.yaml",
+        "table3.yaml"
+      ]
+    },
+    {
+      "inspire": "ins1742786",
+      "tag": "CMS_2019_TOP18006_spin_matrix",
+      "regime": "R2_TTBAR_SPIN_QI",
+      "title": "Measurement of the top quark polarization and $\\mathrm{t\\bar{t}}$ spin correlations using dilepton final states in proton-proton collisions at $\\sqrt{s} =$ 13 TeV",
+      "arxiv_id": "arXiv:1907.03729",
+      "doi": "10.1103/PhysRevD.100.072002",
+      "year": "2019",
+      "collaborations": [
+        "CMS"
+      ],
+      "n_tables_declared": 29,
+      "version": 1,
+      "tarball": "ins1742786_CMS_2019_TOP18006_spin_matrix.tar.gz",
+      "size_kb": 267.6,
+      "status": "OK",
+      "n_yaml_tables": 29,
+      "sample_tables": [
+        "bPMcoefficientsnorm.yaml",
+        "coefficientsnorm.yaml",
+        "fSMnorm.yaml",
+        "normdiffxsec_b1j.yaml",
+        "normdiffxsec_b1k.yaml",
+        "normdiffxsec_b1n.yaml",
+        "normdiffxsec_b1q.yaml",
+        "normdiffxsec_b1r.yaml",
+        "normdiffxsec_b2j.yaml",
+        "normdiffxsec_b2k.yaml",
+        "normdiffxsec_b2n.yaml",
+        "normdiffxsec_b2q.yaml"
+      ]
+    },
+    {
+      "inspire": "ins2795514",
+      "tag": "CMS_2024_TOP23001_entanglement_dilep",
+      "regime": "R2_TTBAR_SPIN_QI",
+      "title": "Observation of quantum entanglement in top quark pair production in proton-proton collisions at $\\sqrt{s}$ = 13 TeV",
+      "arxiv_id": "arXiv:2406.03976",
+      "doi": "10.1088/1361-6633/ad7e4d",
+      "year": "2024",
+      "collaborations": [
+        "CMS"
+      ],
+      "n_tables_declared": 3,
+      "version": 1,
+      "tarball": "ins2795514_CMS_2024_TOP23001_entanglement_dilep.tar.gz",
+      "size_kb": 2.1,
+      "status": "OK",
+      "n_yaml_tables": 3,
+      "sample_tables": [
+        "data1.yaml",
+        "data2.yaml",
+        "data3.yaml"
+      ]
+    },
+    {
+      "inspire": "ins2829523",
+      "tag": "CMS_2024_TOP23007_entanglement_ljets",
+      "regime": "R2_TTBAR_SPIN_QI",
+      "title": "Measurements of polarization and spin correlation and observation of entanglement in top quark pairs using lepton+jets events from proton-proton collisions at $\\sqrt{s}$ = 13 TeV",
+      "arxiv_id": "arXiv:2409.11067",
+      "doi": "10.1103/PhysRevD.110.112016",
+      "year": "2024",
+      "collaborations": [
+        "CMS"
+      ],
+      "n_tables_declared": 40,
+      "version": 1,
+      "tarball": "ins2829523_CMS_2024_TOP23007_entanglement_ljets.tar.gz",
+      "size_kb": 503.1,
+      "status": "OK",
+      "n_yaml_tables": 40,
+      "sample_tables": [
+        "covariance_for_d_differential_in_m(tt).yaml",
+        "covariance_for_d_differential_in_p_t(t).yaml",
+        "covariance_for_d_in_fine_bins_from_m(tt).yaml",
+        "covariance_for_d_in_fine_bins_from_p_t(t).yaml",
+        "covariance_for_d_inclusive_from_m(tt).yaml",
+        "covariance_for_d_inclusive_from_p_t(t).yaml",
+        "covariance_for_dtilde_differential_in_m(tt).yaml",
+        "covariance_for_dtilde_differential_in_p_t(t).yaml",
+        "covariance_for_dtilde_in_fine_bins_from_m(tt).yaml",
+        "covariance_for_dtilde_in_fine_bins_from_p_t(t).yaml",
+        "covariance_for_dtilde_inclusive_from_m(tt).yaml",
+        "covariance_for_dtilde_inclusive_from_p_t(t).yaml"
+      ]
+    },
+    {
+      "inspire": "ins1466778",
+      "tag": "ATLAS_2016_Z_angular_8TeV",
+      "regime": "R3_Z_HIGGS_SMEFT",
+      "title": "Measurement of the angular coefficients in $Z$-boson events using electron and muon pairs from data taken at $\\sqrt{s}=8$ TeV with the ATLAS detector",
+      "arxiv_id": "arXiv:1606.00689",
+      "doi": "10.1007/JHEP08(2016)159",
+      "year": "2016",
+      "collaborations": [
+        "ATLAS"
+      ],
+      "n_tables_declared": 76,
+      "version": 1,
+      "tarball": "ins1466778_ATLAS_2016_Z_angular_8TeV.tar.gz",
+      "size_kb": 1097.5,
+      "status": "OK",
+      "n_yaml_tables": 76,
+      "sample_tables": [
+        "data1.yaml",
+        "data10.yaml",
+        "data11.yaml",
+        "data12.yaml",
+        "data13.yaml",
+        "data14.yaml",
+        "data15.yaml",
+        "data16.yaml",
+        "data17.yaml",
+        "data18.yaml",
+        "data19.yaml",
+        "data2.yaml"
+      ]
+    },
+    {
+      "inspire": "ins3150032",
+      "tag": "CMS_2026_Z_angular_13TeV",
+      "regime": "R3_Z_HIGGS_SMEFT",
+      "title": "Measurement of the Z $\\to$$\u03bc^+\u03bc^-$ angular coefficients in pp collisions at $\\sqrt{s}$ = 13 TeV as functions of transverse momentum and rapidity",
+      "arxiv_id": "arXiv:2604.25678",
+      "doi": null,
+      "year": "2026",
+      "collaborations": [
+        "CMS"
+      ],
+      "n_tables_declared": 34,
+      "version": 1,
+      "tarball": "ins3150032_CMS_2026_Z_angular_13TeV.tar.gz",
+      "size_kb": 18.5,
+      "status": "OK",
+      "n_yaml_tables": 34,
+      "sample_tables": [
+        "covMatrix_0_1_ptbin_0_10.yaml",
+        "covMatrix_0_1_ptbin_10_20.yaml",
+        "covMatrix_0_1_ptbin_120_200.yaml",
+        "covMatrix_0_1_ptbin_200_400.yaml",
+        "covMatrix_0_1_ptbin_20_35.yaml",
+        "covMatrix_0_1_ptbin_35_55.yaml",
+        "covMatrix_0_1_ptbin_55_80.yaml",
+        "covMatrix_0_1_ptbin_80_120.yaml",
+        "covMatrix_1_2.4_ptbin_0_10.yaml",
+        "covMatrix_1_2.4_ptbin_10_20.yaml",
+        "covMatrix_1_2.4_ptbin_120_200.yaml",
+        "covMatrix_1_2.4_ptbin_200_400.yaml"
+      ]
+    },
+    {
+      "inspire": "ins1359451",
+      "tag": "CMS_2015_Z_angular_8TeV",
+      "regime": "R3_Z_HIGGS_SMEFT",
+      "title": "Angular coefficients of Z bosons produced in pp collisions at $\\sqrt{s}$ = 8 TeV and decaying to $\\mu^+ \\mu^-$ as a function of transverse momentum and rapidity",
+      "arxiv_id": "arXiv:1504.03512",
+      "doi": "10.1016/j.physletb.2015.08.061",
+      "year": "2015",
+      "collaborations": [
+        "CMS"
+      ],
+      "n_tables_declared": 2,
+      "version": 1,
+      "tarball": "ins1359451_CMS_2015_Z_angular_8TeV.tar.gz",
+      "size_kb": 2.3,
+      "status": "OK",
+      "n_yaml_tables": 2,
+      "sample_tables": [
+        "Table1.yaml",
+        "Table2.yaml"
+      ]
+    },
+    {
+      "inspire": "ins2104706",
+      "tag": "ATLAS_2022_Higgs_Nature",
+      "regime": "R3_Z_HIGGS_SMEFT",
+      "title": "A detailed map of Higgs boson interactions by the ATLAS experiment ten years after the discovery",
+      "arxiv_id": "arXiv:2207.00092",
+      "doi": "10.1038/s41586-022-04893-w",
+      "year": "2022",
+      "collaborations": [
+        "ATLAS"
+      ],
+      "n_tables_declared": 57,
+      "version": 1,
+      "tarball": "ins2104706_ATLAS_2022_Higgs_Nature.tar.gz",
+      "size_kb": 45.9,
+      "status": "OK",
+      "n_yaml_tables": 57,
+      "sample_tables": [
+        "AuxFig1.yaml",
+        "AuxFig10.yaml",
+        "AuxFig13.yaml",
+        "AuxFig14a.yaml",
+        "AuxFig14a_2.yaml",
+        "AuxFig14b.yaml",
+        "AuxFig14b_2.yaml",
+        "AuxFig14c.yaml",
+        "AuxFig14c_2.yaml",
+        "AuxFig14d.yaml",
+        "AuxFig14d_2.yaml",
+        "AuxFig14e.yaml"
+      ]
+    },
+    {
+      "inspire": "ins2104672",
+      "tag": "CMS_2022_Higgs_Nature",
+      "regime": "R3_Z_HIGGS_SMEFT",
+      "title": "A portrait of the Higgs boson by the CMS experiment ten years after the discovery",
+      "arxiv_id": "arXiv:2207.00043",
+      "doi": "10.1038/s41586-022-04892-x",
+      "year": "2022",
+      "collaborations": [
+        "CMS"
+      ],
+      "n_tables_declared": 22,
+      "version": 1,
+      "tarball": "ins2104672_CMS_2022_Higgs_Nature.tar.gz",
+      "size_kb": 13.1,
+      "status": "OK",
+      "n_yaml_tables": 22,
+      "sample_tables": [
+        "A1_5D.yaml",
+        "A1_5PD.yaml",
+        "A1_6P.yaml",
+        "K1.yaml",
+        "K2.yaml",
+        "K2Undet.yaml",
+        "KL-C2V_68.yaml",
+        "KL-C2V_95.yaml",
+        "KL-C2V_BF.yaml",
+        "KV-KF_68.yaml",
+        "KV-KF_95.yaml",
+        "KV-KF_BF.yaml"
+      ]
+    },
+    {
+      "inspire": "ins3123082",
+      "tag": "CMS_2026_Higgs_combined",
+      "regime": "R3_Z_HIGGS_SMEFT",
+      "title": "Combined measurements and interpretations of Higgs boson production and decay in proton-proton collisions at $\\sqrt{s}$ = 13 TeV",
+      "arxiv_id": "arXiv:2602.18611",
+      "doi": "10.1088/1361-6633/ae72c4",
+      "year": "2026",
+      "collaborations": [
+        "CMS"
+      ],
+      "n_tables_declared": 58,
+      "version": 2,
+      "tarball": "ins3123082_CMS_2026_Higgs_combined.tar.gz",
+      "size_kb": 184.3,
+      "status": "OK",
+      "n_yaml_tables": 58,
+      "sample_tables": [
+        "contour_2HDM_Type1_observed.yaml",
+        "contour_2HDM_Type1_postfit_asimov.yaml",
+        "contour_2HDM_Type2_observed.yaml",
+        "contour_2HDM_Type2_postfit_asimov.yaml",
+        "contour_2HDM_Type3_observed.yaml",
+        "contour_2HDM_Type3_postfit_asimov.yaml",
+        "contour_2HDM_Type4_observed.yaml",
+        "contour_2HDM_Type4_postfit_asimov.yaml",
+        "contour_TrilinearHiggsKLKF2D_Observed_cl68.yaml",
+        "contour_TrilinearHiggsKLKF2D_Observed_cl95.yaml",
+        "contour_TrilinearHiggsKLKV2D_Observed_cl68.yaml",
+        "contour_TrilinearHiggsKLKV2D_Observed_cl95.yaml"
+      ]
+    },
+    {
+      "inspire": "ins2852160",
+      "tag": "CMS_2025_VH_SMEFT",
+      "regime": "R3_Z_HIGGS_SMEFT",
+      "title": "Constraints on standard model effective field theory for a Higgs boson produced in association with W or Z bosons in the H$\\to\\mathrm{b\\bar{b}}$ decay channel in proton-proton collisions at $\\sqrt{s}$ = 13 TeV",
+      "arxiv_id": "arXiv:2411.16907",
+      "doi": "10.1007/JHEP03(2025)114",
+      "year": "2025",
+      "collaborations": [
+        "CMS"
+      ],
+      "n_tables_declared": 32,
+      "version": 1,
+      "tarball": "ins2852160_CMS_2025_VH_SMEFT.tar.gz",
+      "size_kb": 380.2,
+      "status": "OK",
+      "n_yaml_tables": 32,
+      "sample_tables": [
+        "Fig7.yaml",
+        "Fig8.yaml",
+        "scan_k_c0_k_c1.yaml",
+        "scan_k_c0_k_c1_frozen.yaml",
+        "scan_k_c0_k_c2.yaml",
+        "scan_k_c0_k_c2_frozen.yaml",
+        "scan_k_c0_k_c3.yaml",
+        "scan_k_c0_k_c3_frozen.yaml",
+        "scan_k_c0_k_c6.yaml",
+        "scan_k_c0_k_c6_frozen.yaml",
+        "scan_k_c0_k_c7.yaml",
+        "scan_k_c0_k_c7_frozen.yaml"
+      ]
+    },
+    {
+      "inspire": "ins2835035",
+      "tag": "CMS_2024_combined_SMEFT_Higgs_EW_Top_LEP",
+      "regime": "R3_Z_HIGGS_SMEFT",
+      "title": "Combined effective field theory interpretation of Higgs boson, electroweak vector boson, top quark, and multi-jet measurements",
+      "arxiv_id": null,
+      "doi": null,
+      "year": "2024",
+      "collaborations": [
+        "CMS"
+      ],
+      "n_tables_declared": 24,
+      "version": 1,
+      "tarball": "ins2835035_CMS_2024_combined_SMEFT_Higgs_EW_Top_LEP.tar.gz",
+      "size_kb": 92.5,
+      "status": "OK",
+      "n_yaml_tables": 24,
+      "sample_tables": [
+        "EWPO_covariance.yaml",
+        "EWPO_measurement.yaml",
+        "EWPO_parameterization.yaml",
+        "Hgamgam_covariance.yaml",
+        "Hgamgam_measurement.yaml",
+        "Hgamgam_parameterization.yaml",
+        "WW_covariance.yaml",
+        "WW_measurement.yaml",
+        "WW_parameterization.yaml",
+        "Wgam_covariance.yaml",
+        "Wgam_measurement.yaml",
+        "Wgam_parameterization.yaml"
+      ]
+    },
+    {
+      "inspire": "ins1466294",
+      "tag": "CMS_2016_W_helicity_top",
+      "regime": "R4_EW_FLAVOR_BRIDGE",
+      "title": "Measurement of the W boson helicity fractions in the decays of top quark pairs to lepton+jets final states produced in pp collisions at sqrt(s) = 8 TeV",
+      "arxiv_id": "arXiv:1605.09047",
+      "doi": "10.1016/j.physletb.2016.10.007",
+      "year": "2016",
+      "collaborations": [
+        "CMS"
+      ],
+      "n_tables_declared": 3,
+      "version": 1,
+      "tarball": "ins1466294_CMS_2016_W_helicity_top.tar.gz",
+      "size_kb": 1.7,
+      "status": "OK",
+      "n_yaml_tables": 3,
+      "sample_tables": [
+        "Table1.yaml",
+        "Table2.yaml",
+        "Table3.yaml"
+      ]
+    },
+    {
+      "inspire": "ins524027",
+      "tag": "L3_2000_LEP_Z_lineshape_AFB",
+      "regime": "R4_EW_FLAVOR_BRIDGE",
+      "title": "Measurements of cross-sections and forward backward asymmetries at the Z resonance and determination of electroweak parameters",
+      "arxiv_id": "arXiv:hep-ex/0002046",
+      "doi": "10.1007/s100520050001",
+      "year": "2000",
+      "collaborations": [
+        "L3"
+      ],
+      "n_tables_declared": 22,
+      "version": 1,
+      "tarball": "ins524027_L3_2000_LEP_Z_lineshape_AFB.tar.gz",
+      "size_kb": 3.8,
+      "status": "OK",
+      "n_yaml_tables": 22,
+      "sample_tables": [
+        "Table1.yaml",
+        "Table10.yaml",
+        "Table11.yaml",
+        "Table12.yaml",
+        "Table13.yaml",
+        "Table14.yaml",
+        "Table15.yaml",
+        "Table16.yaml",
+        "Table17.yaml",
+        "Table18.yaml",
+        "Table19.yaml",
+        "Table2.yaml"
+      ]
+    }
+  ]
+}

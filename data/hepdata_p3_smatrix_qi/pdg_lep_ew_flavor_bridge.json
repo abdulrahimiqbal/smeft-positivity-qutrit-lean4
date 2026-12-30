@@ -1,0 +1,109 @@
+{
+  "provenance": "Official PDG 2024 (PRD 110, 030001), LEP+SLD EWWG (hep-ex/0509008, Phys. Rept. 427, 257), LEP2 EWWG (arXiv:1302.3415, Phys. Rept. 532, 119), ATLAS+CMS W-helicity combination (arXiv:2005.03799, JHEP 08 (2020) 051), ATLAS Nature 2024 ttbar entanglement (arXiv:2311.07288), ATLAS WZ joint pol (arXiv:2211.09435), ATLAS ZZ4l pol (arXiv:2310.04350).",
+  "fundamental_ew_sm_pdg2024": {
+    "G_F_GeV_m2": {"value": 1.1663788e-5, "err": 6e-12, "unit": "GeV^-2"},
+    "v_EW_GeV": {"value": 246.21965, "err": 0.00006, "unit": "GeV", "note": "(sqrt(2)*G_F)^(-1/2)"},
+    "alpha_em_0_inv": {"value": 137.035999178, "err": 8e-9, "unit": "dimensionless"},
+    "alpha_em_MZ_inv": {"value": 127.951, "err": 0.009, "unit": "dimensionless", "note": "MS-bar at M_Z"},
+    "alpha_s_MZ": {"value": 0.1180, "err": 0.0009, "unit": "dimensionless"},
+    "M_Z_GeV": {"value": 91.1880, "err": 0.0020, "unit": "GeV"},
+    "M_W_GeV_world_avg": {"value": 80.3692, "err": 0.0133, "unit": "GeV", "note": "PDG 2024 conservative/SM-consistent average excluding CDF-II tension; with CDF-II err ~0.133"},
+    "M_W_GeV_SM_fit": {"value": 80.356, "err": 0.006, "unit": "GeV", "note": "PDG 2024 global EW fit"},
+    "M_H_GeV": {"value": 125.20, "err": 0.11, "unit": "GeV"},
+    "M_t_GeV": {"value": 172.57, "err": 0.29, "unit": "GeV", "note": "PDG 2024 direct+cross-section world avg (pole ~172.4+-0.7)"},
+    "M_t_pole_GeV": {"value": 172.4, "err": 0.7, "unit": "GeV"},
+    "m_b_MSbar_GeV": {"value": 4.183, "err": 0.007, "unit": "GeV"},
+    "m_c_MSbar_GeV": {"value": 1.2730, "err": 0.0046, "unit": "GeV"},
+    "m_tau_GeV": {"value": 1.77693, "err": 0.00009, "unit": "GeV"},
+    "m_mu_GeV": {"value": 0.1056583755, "err": 2.3e-9, "unit": "GeV"},
+    "m_e_GeV": {"value": 0.00051099895000, "err": 1.5e-13, "unit": "GeV"},
+    "sin2_thetaW_MSbar_MZ": {"value": 0.23122, "err": 0.00004, "unit": "dimensionless"},
+    "sin2_thetaW_eff_lept": {"value": 0.23154, "err": 0.00006, "unit": "dimensionless"},
+    "sin2_thetaW_onshell": {"value": 0.22320, "err": 0.00026, "unit": "dimensionless", "note": "1 - M_W^2/M_Z^2"},
+    "Gamma_Z_GeV": {"value": 2.4955, "err": 0.0023, "unit": "GeV"},
+    "Gamma_W_GeV": {"value": 2.085, "err": 0.042, "unit": "GeV"},
+    "Gamma_t_GeV": {"value": 1.42, "err": 0.17, "unit": "GeV"}
+  },
+  "derived_sm_couplings_at_EW_scale": {
+    "g2_SU2L": {"value": 0.6517, "note": "e / sin(thetaW) at M_Z (MS-bar)"},
+    "g1_U1Y": {"value": 0.3574, "note": "e / cos(thetaW) at M_Z (MS-bar)"},
+    "y_t_tree": {"value": 0.9912, "note": "sqrt(2)*M_t / v"},
+    "lambda_H_tree": {"value": 0.12927, "note": "M_H^2 / (2 * v^2)"},
+    "ratio_MH_over_MZ": {"value": 1.37299},
+    "ratio_MW_over_MZ": {"value": 0.88136},
+    "ratio_Mt_over_v": {"value": 0.70088},
+    "ratio_MH_over_Mt": {"value": 0.72550}
+  },
+  "oblique_parameters_pdg2024": {
+    "U_fixed_0": {
+      "S": {"value": 0.026, "err": 0.075},
+      "T": {"value": 0.047, "err": 0.066},
+      "corr_ST": 0.90
+    },
+    "U_free": {
+      "S": {"value": 0.021, "err": 0.096},
+      "T": {"value": 0.04, "err": 0.12},
+      "U": {"value": -0.008, "err": 0.092},
+      "corr_ST": 0.91,
+      "corr_SU": -0.62,
+      "corr_TU": -0.83
+    }
+  },
+  "ckm_matrix_pdg2024": {
+    "moduli": {
+      "Vud": {"value": 0.97435, "err": 0.00016},
+      "Vus": {"value": 0.22500, "err": 0.00067},
+      "Vub": {"value": 0.00369, "err": 0.00011},
+      "Vcd": {"value": 0.22486, "err": 0.00067},
+      "Vcs": {"value": 0.97349, "err": 0.00016},
+      "Vcb": {"value": 0.04182, "err": 0.00073},
+      "Vtd": {"value": 0.00857, "err": 0.00019},
+      "Vts": {"value": 0.04110, "err": 0.00072},
+      "Vtb": {"value": 0.999118, "err": 0.000034}
+    },
+    "wolfenstein": {
+      "lambda": {"value": 0.22500, "err": 0.00067},
+      "A": {"value": 0.826, "err": 0.012},
+      "rho_bar": {"value": 0.159, "err": 0.010},
+      "eta_bar": {"value": 0.348, "err": 0.010}
+    },
+    "jarlskog_J": {"value": 3.08e-5, "err": 0.13e-5}
+  },
+  "lep_sld_zpole_hepex0509008": {
+    "Gamma_Z_GeV": {"value": 2.4952, "err": 0.0023},
+    "R_b": {"value": 0.21629, "err": 0.00066},
+    "R_c": {"value": 0.1721, "err": 0.0030},
+    "A_l_LEP_SLD": {"value": 0.1513, "err": 0.0021},
+    "A_e_SLD": {"value": 0.1516, "err": 0.0021},
+    "A_b": {"value": 0.923, "err": 0.020},
+    "A_c": {"value": 0.670, "err": 0.027},
+    "g_Vl_eff": {"value": -0.03783, "err": 0.00041},
+    "g_Al_eff": {"value": -0.50123, "err": 0.00026},
+    "A_FB_0_l": {"value": 0.0171, "err": 0.0010},
+    "A_FB_0_b": {"value": 0.0992, "err": 0.0016},
+    "A_FB_0_c": {"value": 0.0707, "err": 0.0035}
+  },
+  "lep2_ww_atgc_1302_3415": {
+    "g1_Z": {"value": 0.984, "err_plus": 0.018, "err_minus": 0.020},
+    "kappa_gamma": {"value": 0.982, "err": 0.042},
+    "lambda_gamma": {"value": -0.022, "err": 0.019}
+  },
+  "atlas_cms_W_helicity_top_2005_03799": {
+    "F_0": {"value": 0.693, "err": 0.014, "SM_NNLO": 0.687},
+    "F_L": {"value": 0.315, "err": 0.011, "SM_NNLO": 0.311},
+    "F_R": {"value": -0.008, "err": 0.007, "SM_NNLO": 0.0017}
+  },
+  "atlas_nature2024_ttbar_entanglement_2311_07288": {
+    "signal_340_380_GeV": {"D": -0.537, "stat": 0.002, "syst": 0.019, "entanglement_limit": -0.3333333333},
+    "validation_380_500_GeV": {"D": -0.202, "note": "particle-level validation region 1"}
+  },
+  "atlas_wz_joint_polarization_2211_09435": {
+    "f_00": {"value": 0.067, "err": 0.010},
+    "f_0T": {"value": 0.110, "err": 0.029},
+    "f_T0": {"value": 0.179, "err": 0.023},
+    "f_TT": {"value": 0.644, "err": 0.032}
+  },
+  "atlas_zz4l_longitudinal_pol_2310_04350": {
+    "sigma_ZZ_LL_fb": {"value": 2.45, "err": 0.60, "obs_sig_sigma": 4.3}
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Electroweak SMEFT CP-Mixed Positivity Ellipsoids, Spin-1 Qutrit Coherence Bounds, Lean 4.37.1 Formal Proofs, and Blinded ATLAS+CMS Open Data Verification",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "Two zero-free-parameter theoretical collider-physics preprints accompanied by 26 self-contained Lean 4.37.1 machine-verified theorems (zero sorrys, zero custom axioms, zero Mathlib dependencies), exact 4D Minkowski QFT and multi-sector unfolded ATLAS/CMS/LEP2 HEPData verification scripts, and a blinded 61-file ATLAS+CMS 13 TeV Open Data confirmation (DISCOVERY 20% + zero-shot TRANSFER 40%; 175,942 BLIND 40% events strictly sealed). Paper 1 derives the SU(2)_L CP-mixed dim-6^2 + dim-8 causality ellipsoid, basis-independent W-quadrupole law, 19-parameter S-M-T-O_W cancellations, and monotone Three-Tier f_T1t I=2, J=0 UV-scale ceiling (excluding 82.27% No-Unit / 58.09% 1.5 TeV of LEP2 lambda_gamma 95% CL including central -0.022). Paper 2 proves the toponium-immune top spin ratio R_ttbar, the exact Z[sqrt(2)] (3 - 2*sqrt(2)) Z-qutrit coherence ceiling (39/39 unfolded bins), and the finite-energy qqbar -> ZZ 2/15 longitudinal ceiling corroborated against ATLAS H(125) -> ZZ* (+3.4 sigma positive control).",
+  "creators": [
+    {
+      "name": "Iqbal, Abdul Rahim",
+      "affiliation": "Memorial University of Newfoundland"
+    }
+  ],
+  "keywords": [
+    "SMEFT",
+    "Positivity bounds",
+    "S-matrix",
+    "Electroweak physics",
+    "Top-quark spin correlations",
+    "Toponium",
+    "Quantum information at colliders",
+    "Lean 4",
+    "Formal verification",
+    "CERN Open Data",
+    "ATLAS",
+    "CMS"
+  ],
+  "license": "mit",
+  "access_right": "open"
+}

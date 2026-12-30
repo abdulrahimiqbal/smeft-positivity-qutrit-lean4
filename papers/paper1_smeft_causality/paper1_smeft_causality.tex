@@ -1,0 +1,199 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=0.88in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{microtype}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}{Corollary}
+\newtheorem{remark}{Remark}
+
+\title{\textbf{Electroweak CP-Mixed Positivity Ellipsoids, the Basis-Independent $W$-Quadrupole Law, and a Monotone Three-Tier $I=2,\,J=0$ UV-Scale Ceiling}}
+
+\author{Abdul Rahim Iqbal\\
+\small\textit{Memorial University of Newfoundland, St.\ John's, NL, Canada}\\
+\small\texttt{ariqbal@mun.ca}}
+
+\date{December 30, 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Positivity bounds on dimension-8 anomalous quartic gauge couplings (aQGCs) are customarily derived with dimension-6 triple-gauge couplings set to zero, leaving unexploited the quadratic dimension-6$^2$ contributions that enter forward dispersion relations at the same $\mathcal{O}(s^2/\Lambda^4)$ order. We derive the complete forward causality ellipsoid coupling the CP-even and CP-odd $SU(2)_L$ dimension-6 operators $\mathcal{O}_W$ and $\mathcal{O}_{\widetilde{W}}$ with the dimension-8 operators $\mathcal{O}_{T0}$, $\mathcal{O}_{T1}$, $\mathcal{O}_{T2}$, and $\mathcal{O}_{T1\tilde{}}$, together with a basis-independent electroweak $W$-boson quadrupole law, coupled 19-parameter $S$--$M$--$T$--$\mathcal{O}_W$ Schur-complement bounds with exact three-sector cancellations, a gluonic $SU(3)_c$ twin ellipsoid with its $gg\to t\bar{t}$ $\mathcal{O}_{\widetilde{G}}$ kinematic ratio, and a massive-threshold one-loop infrared scalar/top-dipole corollary. By explicit four-dimensional Minkowski Feynman-rule evaluation under both Levi-Civita sign conventions ($\epsilon^{0123}=\pm 1$), we establish the convention-invariant ratio $z_2/z_1 = +1/2$ between the forward $W^1 W^2$ cancellation point $z_1=+18 c_W c_{\widetilde{W}}$ and the same-sign $W^+W^+\to W^+W^+$ ($I=2,\,J=0$) off-diagonal imaginary zero $z_2=+9 c_W c_{\widetilde{W}}$. This proves a strictly monotone three-tier spectral-radius hierarchy---Tier~3 ($\ell^2,\,k=0$) $\le$ Tier~2 (arbitrary single $f_{T1\tilde{}},\,k=1$) $\le$ Tier~1 ($\ell^1,\,k=2$)---enforcing cancellation-proof UV mass ceilings of $3.94\le 4.21\le 4.63\text{ TeV}$ (LQT) at joint CMS dimension-6 edges. Intersecting exact polygon boundaries of the ATLAS 2026 two-dimensional $(f_{T1},f_{T2})$ contours with the physical positivity cone rules out $82.27\%$ (no unitarization) and $58.09\%$ (conservative $1.5\text{ TeV}$ unitarization) of the LEP2 $95\%$~CL $\lambda_\gamma$ interval---excluding the LEP2 central value $\lambda_\gamma=-0.022$ under both schemes---alongside $59.99\%$ of the CMS 2024 linear $c_W$ interval and $99.19\%$ ($82.22\%$) of the ATLAS 2D $(f_{T1},f_{T2})$ contour at joint CMS dimension-6 edges. All 17 core algebraic theorems are machine-verified in Lean~4.37.1 with zero \texttt{sorry}s, zero custom axioms, and zero external library dependencies, and the $SU(3)_c$ CP-odd and high-$m_{4\ell}$ EFT controls are corroborated on blinded ATLAS+CMS 13~TeV Open Data ($175{,}942$ blind events sealed).
+\end{abstract}
+
+\section{Introduction}
+Dispersion relations grounded in Lorentz invariance, analyticity, crossing symmetry, and unitarity carve out sharp positivity cones in the Standard Model Effective Field Theory (SMEFT) \cite{Adams:2006sv,Bi:2019phv,Remmen:2019cyz,Remmen:2020vts,Zhang:2020jyn,Yamashita:2020gtt,Chang:2026vbc,Eboli:2026x}. Recent milestones have pushed pure dimension-8 aQGC positivity and partial-wave unitarity to the full 34-operator C-/P-even and C-/P-odd basis \cite{Eboli:2026x} and confronted it with the 17-operator ATLAS 2026 Run-2 diboson combination \cite{ATLAS:2026aqgc}. Yet virtually all electroweak positivity analyses set the dimension-6 triple-gauge couplings $c_W = c_{\widetilde{W}} = 0$, despite the fact that tree-level $(\mathcal{O}_W,\mathcal{O}_{\widetilde{W}})^2$ exchange contributes at the exact same $\mathcal{O}(s^2/\Lambda^4)$ order in forward $VV\to VV$ scattering as dimension-8 contact terms.
+
+In this paper, we retain both CP-even and CP-odd dimension-6 triple-gauge operators together with CP-even and CP-odd dimension-8 quartic operators, deriving zero-free-parameter algebraic bounds that immediately bridge LEP2, CMS global SMEFT fits \cite{CMS:2024smeft,CMS:2022wz}, CMS top-quark spin tomography \cite{CMS:2024top23007}, and ATLAS 2026 2D aQGC contours \cite{ATLAS:2026aqgc}. Crucially, by combining forward linear-polarization positivity with the $I=2,\,J=0$ same-sign $W^+W^+\to W^+W^+$ partial-wave spectral radius, we close the CP-odd $f_{T1\tilde{}}$ cancellation loophole and prove a strictly monotone three-tier UV mass ceiling. Every algebraic theorem is formally verified in the Lean~4.37.1 proof assistant with zero external library dependencies.
+
+\section{Effective Lagrangian and Exact 4D Minkowski QFT Amplitudes}
+We work in 4D Minkowski space with metric $\eta_{\mu\nu}=\mathrm{diag}(+1,-1,-1,-1)$ and retain both Levi-Civita sign conventions $\epsilon^{0123}=\sigma\in\{+1,-1\}$ explicitly. In the Warsaw/Eboli normalization matched to Ref.~\cite{Bi:2019phv} (with weak coupling absorbed into $c_W, c_{\widetilde{W}}$ in $\mathrm{TeV}^{-2}$ and $f_{Ti}, f_{T1\tilde{}}$ in $\mathrm{TeV}^{-4}$), the relevant $SU(2)_L$ operators are
+\begin{align}
+\mathcal{L}_{6+8} &\supset
+c_W\,\epsilon^{abc} W^a_{\mu}{}^{\nu} W^b_{\nu}{}^{\rho} W^c_{\rho}{}^{\mu}
++ c_{\widetilde{W}}\,\epsilon^{abc} \widetilde{W}^a_{\mu}{}^{\nu} W^b_{\nu}{}^{\rho} W^c_{\rho}{}^{\mu}
++ \frac{f_{T0}}{4}(W^a_{\mu\nu}W^{a\mu\nu})^2 \nonumber\\
+&\quad + \frac{f_{T1}}{4}(W^a_{\mu\nu}W^{b\mu\nu})^2
++ \frac{f_{T2}}{4}(W^a_{\alpha\mu}W^{a\mu\beta})(W^b_{\beta\nu}W^{b\nu\alpha})
++ \frac{f_{T1\tilde{}}}{4}(W^a_{\mu\nu}W^{b\mu\nu})(W^a_{\alpha\beta}\widetilde{W}^{b\alpha\beta}),
+\end{align}
+with $\widetilde{W}^{a\mu\nu}=\frac{1}{2}\epsilon^{\mu\nu\rho\sigma}W^a_{\rho\sigma}$. On any all-incoming massless helicity-$\pm 1$ leg, exact self-duality gives $\widetilde{F}_\pm^{\mu\nu} = \mp i\sigma F_\pm^{\mu\nu}$.
+
+Evaluating the exact tree-level 4D Feynman amplitudes directly from $\mathcal{L}_{6+8}$ (verified symbolically and numerically to $<10^{-10}$ under both $\sigma=+1$ and $\sigma=-1$ with exact unit normalization in \nolinkurl{verify_P3_flagship_A.py}):
+\begin{enumerate}
+\item \textbf{Forward $W^1 W^2 \to W^1 W^2$ linear-polarization matrix:} For linear transverse polarizations $\epsilon_1 = (\cos\alpha,\sin\alpha)$ and $\epsilon_2 = (\cos\beta,\sin\beta)$, the forward dispersion coefficient $M(\alpha,\beta)/s^2 = Q_{11}\cos^2(\alpha-\beta) + 2 Q_{12}\cos(\alpha-\beta)\sin(\alpha-\beta) + Q_{22}\sin^2(\alpha-\beta)$ satisfies
+\begin{equation}
+2Q_{11} = 4f_{T1} + f_{T2} - 36 c_W^2,\qquad
+2Q_{22} = f_{T2} - 36 c_{\widetilde{W}}^2,\qquad
+2Q_{12} = \pm 2(18 c_W c_{\widetilde{W}} - f_{T1\tilde{}}),
+\label{eq:forward_Q}
+\end{equation}
+with exact off-diagonal zero at $z_1 \equiv f_{T1\tilde{}}/(c_W c_{\widetilde{W}}) = +18$.
+\item \textbf{Same-sign $W^+ W^+ \to W^+ W^+$ ($I=2,\,J=0$) helicity partial wave:} Integrating the exact $2\times 2$ helicity amplitude matrix in the $\{|++\rangle,\,|--\rangle\}$ basis over $\cos\theta\in[-1,1]$ yields $a_0^{(I=2)}(s) = \frac{s^2}{64\pi}\begin{pmatrix} I_d & I_o \\ I_o^* & I_d \end{pmatrix}$, where
+\begin{align}
+I_d &= 4 f_{T1} + 2 f_{T2} \quad\text{(identically free of } f_{T0},\,f_{T1\tilde{}},\,c_W^2,\,c_{\widetilde{W}}^2\text{)},\\
+I_o &= -24(c_W - i\sigma c_{\widetilde{W}})^2 + \frac{8}{3}(f_{T0} - i\sigma f_{T0\tilde{}}) + \frac{16}{3}(f_{T1} - i\sigma f_{T1\tilde{}}) + \frac{2}{3}(f_{T2} - i\sigma f_{T2\tilde{}}).
+\label{eq:I2J0}
+\end{align}
+Setting $f_{T0\tilde{}}=f_{T2\tilde{}}=0$ gives $\mathrm{Im}(I_o) = +\sigma\frac{16}{3}(9 c_W c_{\widetilde{W}} - f_{T1\tilde{}})$, whose zero is $z_2 \equiv f_{T1\tilde{}}/(c_W c_{\widetilde{W}}) = +9$. Crucially, the ratio of cancellation points
+\begin{equation}
+\frac{z_2}{z_1} = +\frac{1}{2}
+\label{eq:ratio_half}
+\end{equation}
+is strictly positive and invariant under $\sigma\to -\sigma$, $f_{T1\tilde{}}\to -f_{T1\tilde{}}$, or $c_{\widetilde{W}}\to -c_{\widetilde{W}}$.
+\end{enumerate}
+
+\section{Main Theorems (Formally Verified in Lean 4.37.1)}
+
+\begin{theorem}[Complete $SU(2)_L$ CP-Mixed Causality Ellipsoid and $W$-Quadrupole Law]
+\label{thm:ellipsoid}
+Forward analyticity and unitarity ($M(\alpha,\beta)/s^2 \ge 0$ for all real $\alpha,\beta$) imply $Q\succeq 0$, i.e.,
+\begin{gather}
+4f_{T1} + f_{T2} \ge 36 c_W^2,\qquad f_{T2} \ge 36 c_{\widetilde{W}}^2,\nonumber\\
+(4f_{T1} + f_{T2} - 36 c_W^2)(f_{T2} - 36 c_{\widetilde{W}}^2) \ge 4(18 c_W c_{\widetilde{W}} - f_{T1\tilde{}})^2.
+\label{eq:cp_ellipsoid}
+\end{gather}
+At $f_{T1\tilde{}}=0$, rank-1 cancellation eliminates the quartic $(c_W c_{\widetilde{W}})^2$ term identically, collapsing Eq.~\eqref{eq:cp_ellipsoid} to the exact unit ellipse (and charged $W^+W^-$ partner constraining $f_{T0}$):
+\begin{equation}
+\frac{36 c_W^2}{4f_{T1}+f_{T2}} + \frac{36 c_{\widetilde{W}}^2}{f_{T2}} \le 1,\qquad
+\frac{36 c_W^2}{8f_{T0}+12f_{T1}+5f_{T2}} + \frac{12 c_{\widetilde{W}}^2}{f_{T2}} \le 1.
+\label{eq:unit_ellipse}
+\end{equation}
+This improves over circular helicity $(+,+)$ positivity by an exact factor of $2$ along the diagonal ($36(c_W^2+c_{\widetilde{W}}^2)\le f_{T2}$ vs.\ $18$). Expressed in basis-independent physical multipoles $\Delta Q_W = -6 s_W c_W$, $\widetilde{Q}_W = -6 s_W c_{\widetilde{W}}$ (in $\mathrm{TeV}^{-2}$, with $e$ factored into the standard $W$ multipole definitions) and LEP2 triple-gauge couplings $\lambda_\gamma = (6 M_W^2/g_2) c_W$, $\tilde{\lambda}_\gamma = (6 M_W^2/g_2) c_{\widetilde{W}}$, Eq.~\eqref{eq:unit_ellipse} reads
+\begin{equation}
+\frac{\Delta Q_W^2}{s_W^2(4f_{T1}+f_{T2})} + \frac{\widetilde{Q}_W^2}{s_W^2 f_{T2}} \le 1,\qquad
+\frac{g_2^2 \lambda_\gamma^2}{M_W^4(4f_{T1}+f_{T2})} + \frac{g_2^2 \tilde{\lambda}_\gamma^2}{M_W^4 f_{T2}} \le 1.
+\label{eq:quadrupole}
+\end{equation}
+\end{theorem}
+
+\begin{theorem}[Monotone Three-Tier $f_{T1\tilde{}}$ $I=2,\,J=0$ Spectral-Radius Sandwich and UV Ceiling]
+\label{thm:three_tier}
+From Eq.~\eqref{eq:cp_ellipsoid} and AM-GM on $u=4f_{T1}+f_{T2}-36c_W^2 \ge 0$, $v=f_{T2}-36c_{\widetilde{W}}^2 \ge 0$, the diagonal $I=2,\,J=0$ entry satisfies the master floor
+\begin{equation}
+I_d = 4f_{T1} + 2f_{T2} \ge 36(c_W^2 + c_{\widetilde{W}}^2) + 4|18 c_W c_{\widetilde{W}} - f_{T1\tilde{}}|.
+\label{eq:master_floor}
+\end{equation}
+Because the $2\times 2$ Hermitian spectral radius obeys $\frac{64\pi}{s^2}\rho(a_0^{(I=2)}) = I_d + |I_o| \ge I_d + |\mathrm{Im}(I_o)|$, combining Eq.~\eqref{eq:master_floor} with the triangle inequality $4|18p - z| + \frac{16}{3}|z - 9p| \ge 4|(18p - z)+(z - 9p)| = 36|p|$ (for $p=c_W c_{\widetilde{W}},\,z=f_{T1\tilde{}}$) establishes the strictly monotone three-tier hierarchy:
+\begin{equation}
+\frac{64\pi}{s^2}\rho\!\left(a_0^{(I=2)}\right) \;\ge\;
+\begin{cases}
+36(|c_W| + |c_{\widetilde{W}}|)^2, & \text{\textbf{Tier 1} }(f_{T1\tilde{}}=0,\,\ell^1,\,k=2),\\
+36(c_W^2 + c_{\widetilde{W}}^2 + |c_W c_{\widetilde{W}}|), & \text{\textbf{Tier 2} }(\text{arbitrary }f_{T1\tilde{}}\in\mathbb{R},\,k=1),\\
+36(c_W^2 + c_{\widetilde{W}}^2), & \text{\textbf{Tier 3} }(\text{arbitrary }I_o=0,\,\ell^2,\,k=0).
+\end{cases}
+\label{eq:three_tier}
+\end{equation}
+Tier~2 is sharply saturated at $f_{T1\tilde{}}=+9c_W c_{\widetilde{W}}$ (realized inside the full entangled $\mathbb{C}^6\times\mathbb{C}^6$ positivity cone at, e.g., $c_W=c_{\widetilde{W}}=1,\,f_{T0}=+4.5,\,f_{T1}=0,\,f_{T2}=54,\,f_{T1\tilde{}}=+9$, where $I_d+|\mathrm{Im}(I_o)|=108=36(1+1+1)$). Imposing Lee--Quigg--Thacker unitarity $|\mathrm{Re}\,a_0|\le 1/2$ at $s = M_{\mathrm{UV}}^2$ yields the cancellation-proof UV mass ceiling (multiplied by $2^{1/4}$ under the weaker Argand condition $|a_0|\le 1$)
+\begin{equation}
+M_{\mathrm{UV}}^{(k)} \;\le\; \frac{(8\pi/9)^{1/4}}{\left(c_W^2 + c_{\widetilde{W}}^2 + k|c_W c_{\widetilde{W}}|\right)^{1/4}}, \qquad k\in\{2,1,0\}.
+\label{eq:uv_ceiling}
+\end{equation}
+\end{theorem}
+
+\begin{theorem}[Coupled 19-Parameter $S$--$M$--$T$--$\mathcal{O}_W$ Cone, $SU(3)_c$ Twin, and Massive 1-Loop IR Corollary]
+\label{thm:coupled}
+(a) In the 19-parameter Higgs--gauge sector, Schur-complement positivity across neutral $W^3\leftrightarrow h$, $B\leftrightarrow h$, and $W^3\leftrightarrow B$ mixing exhibits exact operator cancellations removing $(f_{M1},f_{M7})$, $f_{M3}$, and $f_{T6}$ identically: $2E_{Wh}-D_{Wh}=-f_{M0}$, $2E_{Bh}-D_{Bh}=-2f_{M2}$, and $2E_{WB}-D_{WB}=4f_{T5}+f_{T7}$.
+(b) In $SU(3)_c$, the gluonic twin ellipsoid $(4c_3 - 9 c_G^2)(4c_4 - 9 c_{\widetilde{G}}^2)\ge (9 c_G c_{\widetilde{G}} + 2 c_{3\tilde{}})^2$ (extending Ref.~\cite{Ghosh:2022qqq} to the CP-odd $c_{3\tilde{}}$ coupling) pairs with the exact tree-level $gg\to t\bar{t}$ $\mathcal{O}_{\widetilde{G}}$ antisymmetric spin-correlation ratio $\delta C_{nr}^- / \delta C_{nk}^- = -(2m_t/m_{t\bar{t}})\cot\theta^*$.
+(c) Replacing massless logarithms with the exact massive two-body dispersion integral $I(M_*,m) = \int_{4m^2}^{M_*^2}\sqrt{1-4m^2/s}\,ds/s = 2[\operatorname{acosh}(M_*/2m)-\sqrt{1-4m^2/M_*^2}]$ gives Goldstone cross-term cancellation $2(-4c_{H\Box}+c_{HD})^2+(-4c_{H\Box}-2c_{HD})^2 = 48 c_{H\Box}^2 + 6 c_{HD}^2$ and the conditional one-loop IR floor $2f_{S02}+f_{S1}\ge \frac{3}{4\pi^2}I_{\mathrm{gold}}^{\mathrm{eff}}\,c_{H\Box}^2$, where $I_{\mathrm{gold}}^{\mathrm{eff}}=\frac{2}{3}I(M_*,M_W)+\frac{1}{3}I(M_*,M_Z)=3.7753$ at $M_*=1.5\text{ TeV}$ (subject to the standard caveats on finite one-loop UV matching and SM dimension-4 loops \cite{Li:2022rag,Ye:2024fyd,Desai:2025ir}).
+\end{theorem}
+
+\section{Four-Sector Experimental Confrontation and Blinded Open Data Check}
+We confront Theorems~\ref{thm:ellipsoid}--\ref{thm:coupled} with zero free parameters against official unfolded HEPData archives from ATLAS 2026 (\texttt{ins3131531}) \cite{ATLAS:2026aqgc}, CMS 2024 (\texttt{ins2835035}, \texttt{ins2829523}) \cite{CMS:2024smeft,CMS:2024top23007}, CMS 2022 (\texttt{ins1949191}) \cite{CMS:2022wz}, and LEP2 \cite{Schael:2013ita}. To eliminate discretization bias, we compute exact maxima of $4f_{T1}+f_{T2}$, $f_{T2}$, and $2f_{S02}+f_{S1}$ over the exact Sutherland--Hodgman intersection of the published 2D polygons with the physical positivity cone ($f_{T2}\ge 0,\,4f_{T1}+f_{T2}\ge 0$). Results under both ATLAS unitarization schemes are summarized in Table~\ref{tab:p1_bounds} and illustrated in Figs.~\ref{fig:p1_fig1} and \ref{fig:p1_fig2}.
+
+\begin{table}[t]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\caption{Zero-free-parameter causality ceilings, LEP2/CMS exclusions, and monotone Three-Tier $I=2,\,J=0$ UV mass ceilings from exact polygon-cone clipping on ATLAS 2026 2D contours (\texttt{ins3131531}).}
+\label{tab:p1_bounds}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+Observable / Bound & No-Unit.\ (\texttt{tab\_201/174}) & $1.5\text{ TeV}$ (\texttt{tab\_205/178}) \\
+\midrule
+Exact $\max(4f_{T1}+f_{T2}\mid\text{cone})$ $[\mathrm{TeV}^{-4}]$ & $0.4439$ & $2.5980$ \\
+Exact $\max(f_{T2}\mid\text{cone})$ $[\mathrm{TeV}^{-4}]$ & $0.4423$ & $2.3263$ \\
+2D Causality Ceiling $|c_W|$ $[\mathrm{TeV}^{-2}]$ ($|\lambda_\gamma|$) & $\le 0.1110$ ($\le 0.00660$) & $\le 0.2686$ ($\le 0.01597$) \\
+2D / 1D Ceiling $|c_{\widetilde{W}}|$ $[\mathrm{TeV}^{-2}]$ & $\le 0.1108$ / $\le 0.0769$ & $\le 0.2542$ / $\le 0.2055$ \\
+LEP2 $95\%$~CL $\lambda_\gamma$ excluded (central $-0.022$?) & \textbf{82.27\%} (\textbf{ruled out}) & \textbf{58.09\%} (\textbf{ruled out}) \\
+CMS 2024 linear $c_W$ $95\%$~CL excluded & \textbf{59.99\%} & $9.96\%$ \\
+ATLAS 2D $(f_{T1},f_{T2})$ excl.\ (BZZ $\to$ LQ $\to$ Joint) & $86.97\%\to 93.90\%\to \mathbf{99.19\%}$ & $79.75\%\to 81.30\%\to \mathbf{82.22\%}$ \\
+Conditional 1-loop massive IR $|c_{H\Box}|$ $[\mathrm{TeV}^{-2}]$ & $\le 2.608$ & $\le 9.043$ \\
+\midrule
+\multicolumn{3}{@{}l}{\textbf{Three-Tier $I=2,\,J=0$ UV Ceilings [LQT / Argand, TeV]} ($k=2\le k=1\le k=0$):} \\
+LEP2 central ($|c_W|=0.3700,\,c_{\widetilde{W}}=0$) & \multicolumn{2}{c}{$2.125/2.527 \;\le\; 2.125/2.527 \;\le\; 2.125/2.527$} \\
+CMS 2024 linear best-fit ($|c_W|=0.140,\,c_{\widetilde{W}}=0$) & \multicolumn{2}{c}{$3.455/4.109 \;\le\; 3.455/4.109 \;\le\; 3.455/4.109$} \\
+Joint CMS24 LQ + CMS22 CP-odd ($0.065,\,0.0429$) & \multicolumn{2}{c}{$3.935/4.680 \;\le\; \mathbf{4.214/5.011} \;\le\; 4.632/5.508$} \\
+Symmetric benchmark ($0.05,\,0.05$) & \multicolumn{2}{c}{$4.088/4.861 \;\le\; \mathbf{4.393/5.224} \;\le\; 4.861/5.781$} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.98\textwidth]{figures/fig1_atlas2026_T1T2_causality_exclusion.pdf}
+\caption{Exact physical-cone intersections of the ATLAS 2026 2D $(f_{T1},f_{T2})$ $95\%$~CL contours under (a) no unitarization and (b) conservative $1.5\text{ TeV}$ unitarization, alongside (c) the resulting zero-parameter causality exclusions on the LEP2 $\lambda_\gamma$ and CMS 2024 linear $c_W$ intervals. The LEP2 central value $\lambda_\gamma=-0.022$ is excluded under both schemes.}
+\label{fig:p1_fig1}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.98\textwidth]{figures/fig2_three_tier_uv_ceiling_ladder.pdf}
+\caption{(a) Monotone Three-Tier $I=2,\,J=0$ LQT UV mass ceiling versus CP-mixing angle $\theta_{\mathrm{CP}}$, illustrating Tier~1 ($\ell^1,\,k=2$)$\le$Tier~2 (arbitrary single $f_{T1\tilde{}},\,k=1$)$\le$Tier~3 (all-operator $\ell^2,\,k=0$). (b) Exact 4D Minkowski QFT spectral-radius profile versus $z=f_{T1\tilde{}}/(c_W c_{\widetilde{W}})$ at $c_W=c_{\widetilde{W}}=1$, displaying the convention-invariant ratio $z_2/z_1=+1/2$ and exact Tier-2 saturation at $z_2=+9$ ($108=36(1+1+1)$).}
+\label{fig:p1_fig2}
+\end{figure}
+
+In Sector~2 ($t\bar{t}$), unfolded CMS TOP-23-007 inclusive data yields $C_{nr}^-=+0.0159\pm 0.0169$ ($+0.94\sigma$) and $C_{nk}^-=-0.0217\pm 0.0256$ ($-0.85\sigma$), while neutron EDM measurements constrain $|c_{\widetilde{G}}|$ roughly $10^4\times$ more tightly than collider $t\bar{t}$ \cite{deVries:2019nsu}. To verify the unfolding-free CP-odd null and high-mass diboson EFT control directly on raw events, we streamed 61 official ATLAS 13~TeV and CMS 13~TeV Open Data ROOT files over CERN XRootD using deterministic \texttt{blake2b} int64 blinding (\texttt{DISCOVERY} $20\%$, \texttt{TRANSFER} $40\%$, skipping all $175{,}942$ \texttt{BLIND} $40\%$ events prior to observable evaluation): combined ATLAS+CMS $60\%$ dileptonic $t\bar{t}$ ($N=12{,}426$) returns $C_{nr}^-=+0.0291\pm 0.0195$ ($+1.49\sigma$) and $C_{nk}^-=+0.0087\pm 0.0200$ ($+0.43\sigma$, zero MC bias), and raw ATLAS \texttt{TRANSFER} $ZZ\to 4\ell$ in $m_{4\ell}\in[400,1500]\text{ GeV}$ ($N=31$) matches Sherpa cleanly ($f_0=0.225\pm 0.155$ vs.\ $0.236\pm 0.078$, $-0.06\sigma$).
+
+\section{Formal Verification in Lean 4.37.1 and Methodology Disclosure}
+All 17 algebraic theorems of this paper (\texttt{thm1}--\texttt{thm16} plus zero-axiom concrete witnesses \texttt{thm26(1,2)}) are formalized and kernel-verified in \nolinkurl{formal/CernTheorems/P3SmatrixPositivityAndCoherence.lean} under Lean~4.37.1 with zero \texttt{sorry}s, zero custom axioms (\texttt{\#print axioms} depends strictly on standard Lean core \texttt{[propext, Classical.choice, Quot.sound]} for \texttt{thm1}--\texttt{thm16} and zero axioms for \texttt{thm26}), and zero Mathlib dependencies. Reproducible verification scripts and the exact 4D Minkowski QFT derivation are archived with this release.
+
+\paragraph{AI-Assisted Workflow Disclosure.} Symbolic exploration, adversarial literature/sign auditing, and Lean~4 proof scripting were assisted by multi-agent AI tooling; notably, an initial draft sign error in the Tier-2 $f_{T1\tilde{}}$ formula was caught and corrected through independent 4D Feynman-rule verification and explicit causal counterexample construction prior to Lean~4 kernel re-verification. Every analytical formula, numerical check, and manuscript claim has been verified by executable code and the Lean~4 kernel, and the author takes full scientific responsibility for the work.
+
+\begin{thebibliography}{99}
+\setlength{\itemsep}{2pt}\small
+\bibitem{Adams:2006sv} A.~Adams, N.~Arkani-Hamed, S.~Dubovsky, A.~Nicolis, and R.~Rattazzi, \emph{Causality, analyticity and an IR obstruction to UV completion}, JHEP \textbf{10} (2006) 014 [\href{https://arxiv.org/abs/hep-th/0602178}{hep-th/0602178}].
+\bibitem{Bi:2019phv} Q.~Bi, C.~Zhang, and S.-Y.~Zhou, \emph{Positivity constraints on aQGC: carving out the physical parameter space}, JHEP \textbf{06} (2019) 137 [\href{https://arxiv.org/abs/1902.08977}{arXiv:1902.08977}].
+\bibitem{Remmen:2019cyz} G.~N.~Remmen and N.~L.~Rodd, \emph{Consistency of the Standard Model Effective Field Theory}, JHEP \textbf{12} (2019) 032 [\href{https://arxiv.org/abs/1908.09845}{arXiv:1908.09845}].
+\bibitem{Remmen:2020vts} G.~N.~Remmen and N.~L.~Rodd, \emph{Signs, spin, SMEFT: positivity at dimension six}, Phys.\ Rev.\ D \textbf{105} (2022) 036006 [\href{https://arxiv.org/abs/2010.04723}{arXiv:2010.04723}].
+\bibitem{Zhang:2020jyn} C.~Zhang and S.-Y.~Zhou, \emph{Convex geometry perspective on the (Standard Model) effective field theory space}, Phys.\ Rev.\ Lett.\ \textbf{125} (2020) 201601 [\href{https://arxiv.org/abs/2005.03047}{arXiv:2005.03047}].
+\bibitem{Yamashita:2020gtt} K.~Yamashita, C.~Zhang, and S.-Y.~Zhou, \emph{Elastic positivity vs extremal positivity bounds in SMEFT}, JHEP \textbf{01} (2021) 095 [\href{https://arxiv.org/abs/2009.04490}{arXiv:2009.04490}].
+\bibitem{Ghosh:2022qqq} D.~Ghosh, R.~Sharma, and F.~Ullah, \emph{Amplitude's positivity vs.\ subluminality: causality and unitarity constraints on dimension 6 \& 8 gluonic operators in the SMEFT}, JHEP \textbf{02} (2023) 199 [\href{https://arxiv.org/abs/2211.01322}{arXiv:2211.01322}].
+\bibitem{Chang:2026vbc} C.~Chang, Y.~Chen, and S.-Y.~Zhou, \emph{Positivity bounds on vector boson scattering at dimension-8}, JHEP \textbf{11} (2026) 057 [\href{https://arxiv.org/abs/2604.00107}{arXiv:2604.00107}].
+\bibitem{Eboli:2026x} O.~J.~P.~\'Eboli, J.~Lozano-Onrubia, and M.~Rosende Herrero, \emph{Unitarity and positivity constraints on C- or P-odd anomalous quartic couplings} [\href{https://arxiv.org/abs/2611.00133}{arXiv:2611.00133}].
+\bibitem{ATLAS:2026aqgc} ATLAS Collaboration, \emph{Combination of searches for anomalous quartic gauge couplings in Run 2}, HEPData \texttt{ins3131531} [\href{https://arxiv.org/abs/2603.18630}{arXiv:2603.18630}].
+\bibitem{CMS:2024smeft} CMS Collaboration, \emph{Combined SMEFT interpretation of Higgs, diboson, and top measurements}, HEPData \texttt{ins2835035} (2024).
+\bibitem{CMS:2022wz} CMS Collaboration, \emph{Measurement of inclusive and differential $WZ$ polarization and CP-odd aTGC bounds}, HEPData \texttt{ins1949191} (2022).
+\bibitem{CMS:2024top23007} CMS Collaboration, \emph{Measurement of top-quark spin density matrix and entanglement in $t\bar{t}$}, CMS-TOP-23-007, HEPData \texttt{ins2829523} (2024).
+\bibitem{Schael:2013ita} ALEPH, DELPHI, L3, OPAL, and LEP Electroweak Collaborations, \emph{Electroweak measurements in electron--positron collisions at W-boson-pair energies at LEP}, Phys.\ Rept.\ \textbf{532} (2013) 119 [\href{https://arxiv.org/abs/1302.3415}{arXiv:1302.3415}].
+\bibitem{Li:2022rag} X.~Li, \emph{Positivity bounds at one-loop level: the Higgs sector}, JHEP \textbf{05} (2023) 230 [\href{https://arxiv.org/abs/2212.12227}{arXiv:2212.12227}].
+\bibitem{Ye:2024fyd} H.~Ye, H.-J.~He, and J.~Gu, \emph{One-loop IR effects in SMEFT positivity bounds} [\href{https://arxiv.org/abs/2408.10318}{arXiv:2408.10318}].
+\bibitem{Desai:2025ir} A.~Desai and D.~Ghosh, \emph{Infrared logarithms and finite matching in one-loop positivity bounds} [\href{https://arxiv.org/abs/2503.21864}{arXiv:2503.21864}].
+\bibitem{deVries:2019nsu} J.~de~Vries, G.~Falcioni, F.~Herzog, and B.~Ruijl, \emph{Two- and three-loop anomalous dimensions of Weinberg's dimension-six CP-odd gluonic operator}, Phys.\ Rev.\ D \textbf{102} (2020) 016010 [\href{https://arxiv.org/abs/1907.04923}{arXiv:1907.04923}].
+\end{thebibliography}
+
+\end{document}

@@ -1,0 +1,6 @@
+name = "cern-theorems"
+version = "0.1.0"
+defaultTargets = ["CernTheorems"]
+
+[[lean_lib]]
+name = "CernTheorems"
